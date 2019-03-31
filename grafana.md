@@ -10,12 +10,10 @@
 
 ```
 */5 * * * * curl -i -XPOST 'http://localhost:8086/write?db=terrarium' --data-binary "temp value=`curl 192.168.2.101/temp`" &
-
-*/5 * * * * curl -i -XPOST 'http://localhost:8086/write?db=terrarium' --data-binary "hum value=`curl 192.168.2.101/hum`" &```
-
-```*/1 * * * * curl -i -XPOST 'http://localhost:8086/write?db=terrarium' --data-binary "relay value=``curl 192.168.2.101/relay``" &```
-
-```*/1 * * * * curl -i -XPOST 'http://localhost:8086/write?db=terrarium' --data-binary "day value=``curl 192.168.2.101/day``" &```
+*/5 * * * * curl -i -XPOST 'http://localhost:8086/write?db=terrarium' --data-binary "hum value=`curl 192.168.2.101/hum`" &
+*/1 * * * * curl -i -XPOST 'http://localhost:8086/write?db=terrarium' --data-binary "relay value=``curl 192.168.2.101/relay``" &
+*/1 * * * * curl -i -XPOST 'http://localhost:8086/write?db=terrarium' --data-binary "day value=``curl 192.168.2.101/day``" &
+```
 
 (terrason ip is 192.168.2.101)
 
